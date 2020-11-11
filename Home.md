@@ -4,6 +4,6 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick Navigation
 * [About the Project](https://github.com/dotrachit/summit/wiki/About)
-* [Community Guidelines](#)
-* [Setup Guide](#)
-* [Technical Documentation](#)
+* [Community Guidelines](https://github.com/dotrachit/summit/wiki/Community-Guidelines)
+* [Contributing Guidelines](https://github.com/dotrachit/summit/wiki/Contributing-Guidelines)
+* [Technical Documentation](https://github.com/dotrachit/summit/wiki/Technical-Documentation)
