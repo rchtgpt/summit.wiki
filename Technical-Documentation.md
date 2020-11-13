@@ -8,4 +8,4 @@
 
 - The implementation of the algorithm is done in Python. All NLP related tasks have been done with the help of the [Natural Language Toolkit](https://www.nltk.org/).
 
-- Currently, the algorithm supports three kinds of summarisation: <br>short<br/>, <br>medium<br/>, and <br>long<br/>. The user has to decide on which kind of summary should be provided by the code. The division of summary into these three kinds is carried out by manipulating the number of topics that are taken out of the document based on the choice provided by the user
+- Currently, the algorithm supports three kinds of summarisation: <b>short<b/>, <b>medium<b/>, and <b>long<b/>. The user has to decide on which kind of summary should be provided by the code. The division of summary into these three kinds is carried out by manipulating the number of topics that are taken out of the document based on the choice provided by the user
