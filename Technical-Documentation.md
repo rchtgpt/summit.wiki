@@ -5,7 +5,11 @@
 
 ## Backend
 #### Medium API
-The API endpoint provided by a medium is given below https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@${personUsername}. We convert our XML RSS feed to JSON format and then display it on our webpage.
+The API endpoint provided by [Medium](https://medium.com/) looks like this
+```js
+https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@${personUsername}
+```
+We convert our XML RSS feed to JSON format and then display it on our webpage.
 
 #### Machine Learning 
 
