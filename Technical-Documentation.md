@@ -1,9 +1,12 @@
 ## Frontend
 - We used the [React](https://reactjs.org/) framework to build our front-end.
 - All the components were styled using the [react-bootstrap](https://react-bootstrap.github.io/) library.
+- We used [Axios](https://www.npmjs.com/package/axios) to send post request to our [custom summarizer API](https://mlh-summarizer.herokuapp.com/).
 
 ## Backend
-#### Medium API - 
+#### Medium API
+The API endpoint provided by a medium is given below `https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@${personUsername}`. We convert our XML RSS feed to JSON format and then display it on our webpage.
+
 #### Machine Learning 
 
 - We used the [Latent Dirichlet Allocation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) (LDA) algorithm for summarizing the text. It used along with [Gibbs Sampling](https://en.wikipedia.org/wiki/Gibbs_sampling) technique. The combination of these two techniques combined together help us convert a document into a set of topics first and then select the sentences to be present in the summary through a probabilistic score.
